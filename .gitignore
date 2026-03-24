@@ -1,0 +1,54 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Build and packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+pip-wheel-metadata/
+
+# Test and coverage
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# IDE / OS files
+.DS_Store
+.vscode/
+.idea/
+
+# Environment files
+.env
+.env.*
+
+# Model artifacts and training logs
+models/*.keras
+models/logs/
+*.h5
+*.hdf5
+*.ckpt
+*.pb
+*.tflite
+
+# Large datasets
+Face_Mask_Dataset/
+data/
+dataset/
+datasets/
+
+# Generated outputs
+results/
+
